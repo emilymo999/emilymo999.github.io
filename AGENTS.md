@@ -23,8 +23,10 @@ Serves the repo at http://localhost:8000. It maps extensionless URLs to `.html` 
 | --- | --- | --- |
 | `/` | `index.html` | Homepage: intro, bullet list of roles, contact links |
 | `/work` | `work.html` | Timeline of jobs (`.timeline-entry` blocks) |
-| `/other` | `other.html` | Titled "Misc" in the nav and heading. Interests, Books / Media and Music in three columns, each split into "Current" and "Top" lists (Music songs link to Spotify); an "Intakes" row (book, podcast, song; commented out, hidden for now), and a "Principles" quote list |
+| `/misc` | `misc.html` | Interests, Books / Media and Music in three columns, each split into "Current" and "Top" lists (the Top labels line up across columns via CSS subgrid; Music songs link to Spotify); an "Intakes" row (book, podcast, song; commented out, hidden for now), and a "Principles" quote list |
 | `/24` | `24.html` + `twentyfour.js` | The 24 card game (see below) |
+
+`other.html` only redirects the old `/other` URL to `/misc`, so existing links keep working. The Misc page's CSS classes still use the `other-` prefix.
 
 The nav (`<nav class="site-nav">`) is copied into each of those four pages. When adding a page, add its link to all of them.
 
@@ -34,7 +36,7 @@ The nav (`<nav class="site-nav">`) is copied into each of those four pages. When
 
 Everything shares one stylesheet, `style.css`. The 24 game's styles live in its own `/* 24 game */` section there.
 
-- **Palette:** background `#f7f4ef`, body text `#444444`, headings and links `#222222`, muted text `#666666` / `#999999`, borders `#ddd6c9`. The 24 page overrides the background to pastel orange `#fde8d4` via `<html class="page-24">`, with card borders `#f5b98a`.
+- **Palette:** background `#f7f4ef`, body text `#444444`, headings and links `#222222`, muted text `#666666` / `#999999`, borders `#ddd6c9` (the Misc page's heading underlines use a slightly darker `#c9bfae`). The 24 page overrides the background to pastel orange `#fde8d4` via `<html class="page-24">`, with card borders `#f5b98a`.
 - **Sizes:** body text is small (12px), `h1` is 28px, and the content column is at most 668px wide.
 - **Fonts:** every font stack lists the Windows font first, then a Google Font, e.g. `'Segoe UI', 'Open Sans', sans-serif` and `Garamond, 'Libre Baskerville', 'Times New Roman', serif`. That way Windows keeps Segoe UI and Garamond, while Macs and phones (which lack them) get Open Sans and Libre Baskerville. The Google Fonts `@import` is the first line of `style.css`. Keep this order when adding new font stacks. If you add an italic or a new weight, add it to that `@import` as well, or Macs will fake it.
 - **Load-in animation:** `.site-nav` and `.page-layout` fade in on page load. All motion respects `prefers-reduced-motion`.

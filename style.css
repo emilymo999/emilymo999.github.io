@@ -170,7 +170,7 @@ strong {
     color: #222222;
     padding-bottom: 8px;
     margin-bottom: 12px;
-    border-bottom: 1px solid #ddd6c9;
+    border-bottom: 1px solid #c9bfae;
 }
 
 .other-columns {
@@ -181,11 +181,13 @@ strong {
 }
 
 /* Each column shares the parent's rows (label, Current, list, Top, list),
-   so the Top lists line up even when the Current lists differ in height */
+   so the Top labels line up even when the Current lists differ in height.
+   The items themselves keep their natural spacing. */
 .other-column {
     display: grid;
     grid-row: span 5;
     grid-template-rows: subgrid;
+    align-content: start;
 }
 
 .other-column ul {
@@ -205,7 +207,7 @@ strong {
 .other-sublabel {
     font-family: 'Segoe UI', 'Open Sans', sans-serif;
     font-size: 12px;
-    color: #999999;
+    color: #777777;
     margin-bottom: 10px;
 }
 
