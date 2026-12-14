@@ -176,8 +176,16 @@ strong {
 .other-columns {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
+    gap: 0 28px;
     margin-top: 32px;
+}
+
+/* Each column shares the parent's rows (label, Current, list, Top, list),
+   so the Top lists line up even when the Current lists differ in height */
+.other-column {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
 }
 
 .other-column ul {
@@ -192,6 +200,33 @@ strong {
     font-size: 12px;
     color: #444444;
     margin-bottom: 10px;
+}
+
+.other-sublabel {
+    font-family: 'Segoe UI', 'Open Sans', sans-serif;
+    font-size: 12px;
+    color: #999999;
+    margin-bottom: 10px;
+}
+
+.other-column ul + .other-sublabel {
+    margin-top: 12px;
+}
+
+/* Books / Media and Music entries: author or song on its own line, in light gray */
+.other-column .item-title,
+.other-column .item-by {
+    display: block;
+}
+
+.other-column .item-by {
+    color: #999999;
+    margin-top: 2px;
+    text-decoration: none;
+}
+
+.other-column a.item-by:hover {
+    color: #222222;
 }
 
 .other-section {
@@ -247,6 +282,15 @@ strong {
     .other-columns {
         grid-template-columns: 1fr;
         gap: 24px;
+    }
+
+    .other-column {
+        display: block;
+        grid-row: auto;
+    }
+
+    .other-column ul + .other-sublabel {
+        margin-top: 22px;
     }
 
     .intakes {
