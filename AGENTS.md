@@ -23,7 +23,7 @@ Serves the repo at http://localhost:8000. It maps extensionless URLs to `.html` 
 | --- | --- | --- |
 | `/` | `index.html` | Homepage: intro, bullet list of roles, contact links |
 | `/work` | `work.html` | Timeline of jobs (`.timeline-entry` blocks) |
-| `/other` | `other.html` | Interests in three columns, plus a "Principles" quote list |
+| `/other` | `other.html` | Titled "Misc" in the nav and heading. Interests in three columns, an "Intakes" row (book, podcast, song; commented out, hidden for now), and a "Principles" quote list |
 | `/24` | `24.html` + `twentyfour.js` | The 24 card game (see below) |
 
 The nav (`<nav class="site-nav">`) is copied into each of those four pages. When adding a page, add its link to all of them.

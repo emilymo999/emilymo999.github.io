@@ -198,6 +198,31 @@ strong {
     margin-top: 40px;
 }
 
+.intakes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.intake {
+    font-family: 'Segoe UI', 'Open Sans', sans-serif;
+    font-size: 12px;
+}
+
+.intake-kind {
+    color: #999999;
+    margin-bottom: 10px;
+}
+
+.intake-title {
+    color: #222222;
+}
+
+.intake-by {
+    color: #666666;
+    margin-top: 2px;
+}
+
 .quote-list {
     list-style: none;
     padding-left: 0;
@@ -222,6 +247,10 @@ strong {
     .other-columns {
         grid-template-columns: 1fr;
         gap: 24px;
+    }
+
+    .intakes {
+        gap: 16px;
     }
 }
 
