@@ -23,7 +23,7 @@ Serves the repo at http://localhost:8000. It maps extensionless URLs to `.html` 
 | --- | --- | --- |
 | `/` | `index.html` | Homepage: intro, bullet list of roles, contact links |
 | `/work` | `work.html` | Timeline of jobs (`.timeline-entry` blocks) |
-| `/misc` | `misc.html` | Interests, Books / Media and Music in three columns, each split into "Current" and "Top" lists (the Top labels line up across columns via CSS subgrid; Music songs link to Spotify); an "Intakes" row (book, podcast, song; commented out, hidden for now), and a "Principles" quote list |
+| `/misc` | `misc.html` | Heading reads "Miscellaneous" (nav label stays "Misc"). Interests, Books / Media and Music in three columns, each split into "Current" and "Top" lists (the Top labels line up across columns via CSS subgrid; Music songs link to Spotify); an "Intakes" row (book, podcast, song; commented out, hidden for now), and a "Principles" quote list |
 | `/24` | `24.html` + `twentyfour.js` | The 24 card game (see below) |
 
 `other.html` only redirects the old `/other` URL to `/misc`, so existing links keep working. The Misc page's CSS classes still use the `other-` prefix.
